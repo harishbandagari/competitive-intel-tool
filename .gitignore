@@ -1,0 +1,6 @@
+.env
+intel_reports/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
